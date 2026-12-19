@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Notiq</string>
+    <string name="widget_description">Today’s reminders from Notiq. Switches day automatically at midnight.</string>
+</resources>
